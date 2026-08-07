@@ -1,0 +1,6 @@
+{
+  "name": "山海无恙",
+  "description": "收集异兽，签订契约。合理出牌，击败强敌。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
